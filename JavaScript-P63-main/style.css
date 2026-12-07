@@ -1,0 +1,20 @@
+table {
+  width: 100%;
+  border-collapse: collapse; /* Прибирає подвійні рамки між комірками */
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid #dddddd; /* Тонка сіра рамка */
+  text-align: left;
+  padding: 10px; /* Відступи всередині комірок */
+}
+
+th {
+  background-color: #f2f2f2; /* Світло-сірий фон для заголовка */
+  color: #333333;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* Чергування кольору рядків для зручності */
+}
